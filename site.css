@@ -55,3 +55,4 @@ a{color:inherit}
 .fmark b{color:var(--amber)}
 .nf{min-height:80vh;display:flex;flex-direction:column;gap:12px;justify-content:center;align-items:flex-start;padding:24px;background:var(--navy);color:#fff}
 @media(min-width:860px){.stagegrid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}.stillgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.herogrid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}.steps ol{grid-template-columns:repeat(3,minmax(0,1fr))}.stage{padding:56px 0 80px}}
+.dl{margin-top:18px}.dl .small{display:block;margin-top:10px}
