@@ -64,3 +64,13 @@ a{color:inherit}
 .nums{padding:56px 0;background:#fff;border-top:1px solid #e6e2d8}.nums p{max-width:62ch}
 .honest.white{background:#fff;border-top:1px solid #e6e2d8}
 .pic{margin:0 0 40px;max-width:760px}.pic img{width:100%;height:auto;display:block;border-radius:6px}.pic figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.more{padding:64px 0;background:#fff;border-top:1px solid #e6e2d8}
+.morelede{color:var(--muted);max-width:56ch}
+.morelist{list-style:none;padding:0;margin:28px 0 0;border-top:4px solid var(--navy)}
+.morelist li{display:grid;gap:12px 32px;padding:22px 0;border-bottom:1px solid #e6e2d8}
+.morelist h3{margin-bottom:.2em}
+.morelist p{color:var(--muted);max-width:60ch;margin:0}
+.morelist p a{color:var(--navy);font-weight:700}
+.ask{justify-self:start;align-self:center;font-weight:800;color:var(--navy);text-decoration:none;border:2px solid var(--navy);padding:11px 20px;border-radius:999px;min-height:48px;white-space:nowrap}
+.ask:hover{background:var(--navy);color:#fff}
+@media(min-width:860px){.morelist li{grid-template-columns:minmax(0,1fr) auto}.ask{justify-self:end}}
