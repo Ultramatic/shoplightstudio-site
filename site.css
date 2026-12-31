@@ -63,3 +63,4 @@ a{color:inherit}
 .plain{max-width:62ch;padding-left:1.2em;margin:0}.plain li{margin-bottom:.5em}
 .nums{padding:56px 0;background:#fff;border-top:1px solid #e6e2d8}.nums p{max-width:62ch}
 .honest.white{background:#fff;border-top:1px solid #e6e2d8}
+.pic{margin:0 0 40px;max-width:760px}.pic img{width:100%;height:auto;display:block;border-radius:6px}.pic figcaption{font-size:14px;color:var(--muted);margin-top:8px}
