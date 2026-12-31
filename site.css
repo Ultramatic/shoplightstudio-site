@@ -60,3 +60,6 @@ a{color:inherit}
 .figs b{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;font-size:30px;display:block;line-height:1.1}
 .figs li{padding-left:0}.figs li::before{display:none}
 .offer .btn.dark{background:var(--deep);color:#fff}
+.plain{max-width:62ch;padding-left:1.2em;margin:0}.plain li{margin-bottom:.5em}
+.nums{padding:56px 0;background:#fff;border-top:1px solid #e6e2d8}.nums p{max-width:62ch}
+.honest.white{background:#fff;border-top:1px solid #e6e2d8}
